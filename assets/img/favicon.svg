@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Mauro Dotti monogram</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#122235"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="14" y1="18" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6edf7"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13" fill="none" stroke="#5eead4" stroke-opacity=".35"/>
+  <path d="M15 45V20h5l7.5 12.5L35 20h5v25h-5V29l-6.4 10.5h-2.2L20 29v16h-5z" fill="url(#mark)"/>
+  <path d="M43 45V20h7.5c7 0 11.5 4.8 11.5 12.5S57.5 45 50.5 45H43zm5-4.5h2.4c4.2 0 6.6-2.8 6.6-8s-2.4-8-6.6-8H48v16z" fill="#5eead4" fill-opacity=".92"/>
+</svg>

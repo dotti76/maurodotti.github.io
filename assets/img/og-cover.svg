@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Mauro Dotti — Senior Software Engineer</title>
+  <desc id="desc">Enterprise systems across Java, Spring, Kafka, Salesforce and Angular.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset=".55" stop-color="#0a1220"/>
+      <stop offset="1" stop-color="#050810"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(980 120) rotate(135) scale(520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5eead4" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94a3b8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="80" y="104" width="1" height="422" fill="#5eead4" opacity=".7"/>
+  <rect x="80" y="104" width="36" height="1" fill="#5eead4" opacity=".35"/>
+  <rect x="40" y="40" width="52" height="52" rx="13" fill="#0d1828" stroke="#5eead4" stroke-opacity=".45"/>
+  <text x="66" y="72" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">MD</text>
+  <text x="80" y="210" fill="#e6edf7" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2">MAURO DOTTI</text>
+  <text x="82" y="272" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Senior Software Engineer</text>
+  <rect x="82" y="316" width="620" height="1" fill="#94a3b8" opacity=".25"/>
+  <text x="82" y="372" fill="#94a3b8" font-family="Consolas, monospace" font-size="21">Java · Spring · Kafka · Salesforce · Angular</text>
+  <text x="82" y="412" fill="#94a3b8" font-family="Consolas, monospace" font-size="21">PostgreSQL · Oracle · Docker · CI/CD · Linux</text>
+  <text x="82" y="500" fill="#e6edf7" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">20+ years building enterprise systems.</text>
+  <text x="82" y="548" fill="#5eead4" font-family="Consolas, monospace" font-size="20">maurodotti.github.io</text>
+  <g opacity=".8">
+    <circle cx="972" cy="315" r="118" fill="none" stroke="#5eead4" stroke-opacity=".16"/>
+    <circle cx="972" cy="315" r="78" fill="none" stroke="#5eead4" stroke-opacity=".24"/>
+    <circle cx="972" cy="315" r="39" fill="#5eead4" fill-opacity=".08" stroke="#5eead4" stroke-opacity=".4"/>
+    <path d="M948 292l-20 23 20 23M996 292l20 23-20 23" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

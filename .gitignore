@@ -1,0 +1,7 @@
+# Source CV and personal documents should not be published
+CV_2026_Eng.pdf
+
+# Local screenshots and OS files
+screenshot-*.png
+.DS_Store
+Thumbs.db
