@@ -334,25 +334,26 @@ a {
   max-width: 690px;
 }
 
-.hero-identity {
-  display: flex;
-  align-items: center;
+.hero-title-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 18px;
+  align-items: start;
+  margin: 22px 0 26px;
+}
+
+.hero-title-row h1 {
+  margin: 0;
 }
 
 .hero-photo {
-  width: 92px;
-  height: 92px;
-  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
   object-fit: cover;
   border: 1px solid rgba(94, 234, 212, 0.45);
-  border-radius: 22px;
+  border-radius: 12px;
   background: var(--surface-strong);
-  box-shadow: 0 0 0 6px rgba(94, 234, 212, 0.045), 0 18px 46px rgba(0, 0, 0, 0.42);
-}
-
-.hero-identity .eyebrow {
-  min-width: 0;
+  box-shadow: 0 0 0 3px rgba(94, 234, 212, 0.045), 0 8px 22px rgba(0, 0, 0, 0.4);
 }
 
 .eyebrow {
@@ -1551,18 +1552,18 @@ p {
     padding-bottom: 80px;
   }
 
-  .hero-identity {
-    gap: 14px;
+  .hero-title-row {
+    gap: 12px;
   }
 
   .hero-photo {
-    width: 76px;
-    height: 76px;
-    border-radius: 18px;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
   }
 
   .hero h1 {
-    font-size: clamp(2.55rem, 12vw, 3.8rem);
+    font-size: clamp(2.4rem, 11.5vw, 3.8rem);
   }
 
   .hero-lede {
@@ -1675,14 +1676,14 @@ p {
     font-size: 11px;
   }
 
-  .hero-identity {
-    gap: 12px;
+  .hero-title-row {
+    gap: 10px;
   }
 
   .hero-photo {
-    width: 66px;
-    height: 66px;
-    border-radius: 16px;
+    width: 33px;
+    height: 33px;
+    border-radius: 9px;
   }
 }
 
