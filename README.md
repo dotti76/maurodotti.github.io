@@ -56,6 +56,7 @@ The included `.nojekyll` file prevents GitHub Pages from running Jekyll on the s
 │   └── img/
 │       ├── favicon.svg
 │       ├── apple-touch-icon.png
+│       ├── fotoMauroDotti.jpeg
 │       ├── og-cover.png
 │       └── og-cover.svg
 ├── robots.txt
@@ -68,6 +69,7 @@ The included `.nojekyll` file prevents GitHub Pages from running Jekyll on the s
 ## Editing content
 
 - Page content, experience entries and project descriptions live in `index.html`.
+- The hero portrait is `assets/img/fotoMauroDotti.jpeg`.
 - Colors, typography, spacing and responsive rules live in `assets/css/styles.css`.
 - Navigation, scroll reveal, experience filtering and copy-email behavior live in `assets/js/main.js`.
 
